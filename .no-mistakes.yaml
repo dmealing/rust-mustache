@@ -1,0 +1,6 @@
+commands:
+  # The spec tests read the mustache/spec submodule.
+  test: "git submodule update --init && cargo test"
+
+test:
+  live_evidence: false
